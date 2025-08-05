@@ -215,7 +215,7 @@ document.addEventListener(
 
     let layout = new KeyboardLayout(document.getElementById("vkb"));
 
-    const layouts = ["en-US", "fr-FR"];
+    const layouts = ["en-US", "fr-FR", "ru-RU"];
 
     for (lang of layouts) {
       await layout.loadLayout(lang);
